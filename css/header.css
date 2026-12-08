@@ -1,0 +1,170 @@
+/* ============================== VARIÁVEIS DO CABEÇALHO E BOTÕES ============================== */
+:root {
+  /* Cabeçalho */
+  --cabecalho-fundo: rgba(10, 10, 10, 0.95);
+  --cabecalho-borda: #2a2a2a;
+  --cabecalho-sombra: rgba(0, 0, 0, 0.65);
+  --cabecalho-texto: #ffffff;
+  --cabecalho-ativo: #d93829;
+
+  /* Botões */
+  --botao-fundo: #d93829;
+  --botao-fundo-hover: #f3a833;
+  --botao-texto: #ffffff;
+  --botao-reserva-fundo: #f3a833;
+  --botao-reserva-hover: #d93829;
+  --botao-sombra-hover: rgba(0, 0, 0, 0.7);
+
+  /* Menu Mobile */
+  --menu-mobile-fundo: #161616;
+  --menu-mobile-borda: #2a2a2a;
+  --menu-mobile-sombra: rgba(0, 0, 0, 0.75);
+}
+/* ============================== CABEÇALHO ============================== */
+header {
+  width: 100%;
+  padding: 1.5rem 8%;
+  position: sticky;
+  top: 0;
+  background: var(--cabecalho-fundo);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid var(--cabecalho-borda);
+  box-shadow: 0 2px 10px var(--cabecalho-sombra);
+}
+
+#barra-navegacao {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo-navegacao {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo {
+  width: 48px;
+}
+
+.box-carrinho {
+  display: flex;
+  padding-top: 0.5rem;
+}
+
+#cart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.quantidade-Carrinho {
+  font-size: 1.5rem;
+  color: var(--botao-reserva-fundo);
+  padding: 0.25rem 0.25rem;
+}
+
+.carrinho-image {
+  background-color: var(--cabecalho-texto);
+  width: 40px;
+  padding: 0 4px;
+}
+
+.carrinho-compras {
+  margin-right: 1rem;
+}
+
+#logo-navegacao span {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--cabecalho-texto);
+  letter-spacing: 1px;
+}
+
+#lista-navegacao {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.item-navegacao a {
+  text-decoration: none;
+  color: var(--cabecalho-texto);
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.item-navegacao a:hover,
+.item-navegacao.ativo a {
+  color: var(--cabecalho-ativo);
+}
+
+.bi-cart2 img {
+  width: 50px;
+}
+
+/* ============================== BOTÃO ============================== */
+.botao-padrao {
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--botao-fundo);
+  border-radius: 8px;
+  padding: 0.8rem 2rem;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--botao-texto);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.botao-padrao:hover {
+  background: var(--botao-fundo-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--botao-sombra-hover);
+}
+
+.reserve-btn {
+  background: var(--botao-reserva-fundo);
+}
+
+.reserve-btn:hover {
+  background: var(--botao-reserva-hover);
+}
+
+/* ============================== BOTÃO MOBILE ============================== */
+#botao-mobile {
+  display: none;
+}
+
+#botao-mobile img {
+  width: 2rem;
+  background: var(--botao-reserva-fundo);
+}
+
+#menu-mobile {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: var(--menu-mobile-fundo);
+  padding: 1rem;
+  border-bottom: 1px solid var(--menu-mobile-borda);
+  box-shadow: 0 10px 30px var(--menu-mobile-sombra);
+}
+
+#lista-navegacao-mobile .item-navegacao a {
+  color: var(--cabecalho-texto);
+  font-size: 1.2rem;
+}

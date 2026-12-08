@@ -1,0 +1,169 @@
+/* ============================== VARIÁVEIS DO HERO ============================== */
+:root {
+  --hero-fundo-inicio: #0a0a0a;
+  --hero-fundo-fim: #161616;
+  --hero-titulo: #ffffff;
+  --hero-subtitulo: #f3a833;
+  --hero-descricao: #b3b3b3;
+  --hero-btn-primario-fundo: #d93829;
+  --hero-btn-primario-texto: #ffffff;
+  --hero-btn-secundario-fundo: #161616;
+  --hero-btn-secundario-texto: #ffffff;
+}
+/* Opção 2: Vidro fosco com borda brilhante */
+--horario-aberto-fundo: rgba(22, 163, 74, 0.35);
+--horario-aberto-texto: #dcfce7;
+--horario-aberto-borda: #4ade80;
+
+--horario-fechado-fundo: rgba(220, 38, 38, 0.45);
+--horario-fechado-texto: #fee2e2;
+--horario-fechado-borda: #f87171;
+
+.horario {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #27272a;
+  border: 1px solid #52525b;
+  padding: 8px 18px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.horario.horario-aberto {
+  background-color: #15803d;
+  color: #ffffff;
+  border-color: #4ade80;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+}
+
+.horario.horario-fechado {
+  background-color: #b91c1c;
+  color: #ffffff;
+  border-color: #fca5a5;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+}
+
+/* ============================== HERO ============================== */
+
+/* ============================== HERO ============================== */
+
+.hero-content {
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--hero-titulo);
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.hero-tagline {
+  font-size: 1.2rem;
+  color: var(--hero-subtitulo);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--hero-descricao);
+  margin-bottom: 3rem;
+  line-height: 1.8;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  color: var(--hero-btn-primario-texto);
+}
+
+.primary-btn {
+  background: var(--hero-btn-primario-fundo);
+}
+
+.secondary-btn {
+  background: var(--hero-btn-secundario-fundo);
+  color: var(--hero-btn-secundario-texto);
+}
+
+#inicio {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  clip-path: inset(0); /* Impede o video fixed de vazar para outras secoes */
+  isolation: isolate; /* Prende o z-index: -1 dentro do #inicio */
+}
+
+/* Camada escura sobre o vídeo para manter a leitura do texto */
+#inicio::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 10, 10, 0.78),
+    rgba(10, 10, 10, 0.58)
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-video.pronto {
+  opacity: 1;
+}
+
+/* Garante que o conteúdo fique na frente do vídeo e da camada escura */
+#inicio .container {
+  position: relative;
+  z-index: 2;
+}
+
+video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  object-fit: cover;
+  filter: brightness(60%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  pointer-events: none;
+}

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO, Autor e Assuntos da Pizzaria -->
+    <meta name="author" content="Seu Nome ou Nome da Agência" />
+    <meta
+      name="description"
+      content="Pizzaria artesanal com massa de fermentação natural, ingredientes selecionados, sabores tradicionais e especiais para salão, retirada ou delivery."
+    />
+    <meta
+      name="keywords"
+      content="pizzaria, pizza artesanal, delivery de pizza, sabores de pizza, pizza tradicional, pizza especial, borda recheada, forno a lenha, pedido online"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#b22222" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon (1).ico" />
+    <link rel="apple-touch-icon" href="favicon/favicon.ico" />
+
+    <!-- Open Graph (Compartilhamento em redes sociais e WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta
+      property="og:title"
+      content="Pizzaria | Massas Artesanais e Delivery"
+    />
+    <meta
+      property="og:description"
+      content="Pizzas preparadas na hora com massa leve, recheios generosos e entrega rápida."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Pizzaria | Massas Artesanais e Delivery"
+    />
+    <meta
+      name="twitter:description"
+      content="Pizzas tradicionais e especiais feitas na hora para comer no salão ou pedir no delivery."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="css/geral.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsivo.css" />
+    <link rel="stylesheet" href="css/pagina-2.css" />
+
+    <title>Pizzaria | Massas Artesanais e Delivery</title>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container">
+        <nav id="barra-navegacao">
+          <div id="logo-navegacao">
+            <img
+              src="assets/img/icones/logo-pizza-redimensionada.webp"
+              alt="logo-pizza"
+              class="logo"
+            />
+            <span>Pizzaria Artesanal</span>
+          </div>
+          <ul id="lista-navegacao">
+            <li class="item-navegacao">
+              <a href="index.html">Continuar comprando</a>
+            </li>
+          </ul>
+          <div class="navegacao" aria-label="Navegação principal">
+            <button
+              id="cart-btn"
+              class="box-carrinho"
+              type="button"
+              aria-label="Abrir carrinho"
+            >
+              <span class="carrinho-compras">
+                <img
+                  src="assets/img/icones/carrinho-de-compras.png"
+                  alt="Carrinho de compras"
+                  class="carrinho-image"
+                />
+              </span>
+              <span id="cart-count" class="quantidade-Carrinho">0</span>
+            </button>
+          </div>
+
+          <button id="botao-mobile">
+            <img
+              src="assets/img/icones/fechado.svg"
+              class="icone-menu"
+              alt="Menu"
+            />
+          </button>
+        </nav>
+        <div id="menu-mobile">
+          <ul id="lista-navegacao-mobile">
+            <li class="item-navegacao">
+              <a href="index.html#inicio">Home</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="index.html#food-menu">Menu</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="index.html#drinks-menu">Bebidas</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="index.html#reservations">Reserve</a>
+            </li>
+          </ul>
+          <a href="index.html#reservations" class="botao-padrao">
+            Reserve uma Mesa
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =============================================
+     MODAL DO CARRINHO
+     ============================================= -->
+    <div class="container-modal">
+      <div class="modal-caixa-menor" id="cart-modal">
+        <h2 class="meu-carinho">Meu carrinho</h2>
+
+        <div id="cart-itens" class="card-item"></div>
+        <p class="preco-total">Total: <span id="cart-total">0.00</span></p>
+
+        <p class="endereco-entrega">ENDEREÇO DE ENTREGA</p>
+
+        <!-- 1. Campo de CEP -->
+        <input
+          type="text"
+          placeholder="Digite seu CEP (ex: 01001000)"
+          id="cep-input"
+          class="input-type"
+        />
+
+        <!-- 2. Campo da Rua (preenchido pela API) -->
+        <input
+          type="text"
+          placeholder="Rua, Bairro, Cidade"
+          id="address"
+          class="input-type"
+        />
+
+        <!-- 3. Campo de Número / Complemento -->
+        <input
+          type="text"
+          placeholder="Número da casa / Apto / Bloco"
+          id="address-number"
+          class="input-type"
+        />
+
+        <p class="digite-erro hidden" id="address-warn">
+          Digite seu endereco completo
+        </p>
+
+        <div class="botoes-modal">
+          <button type="button" id="close-modal-btn" class="botao">
+            Fechar
+          </button>
+          <button type="button" id="checkout-btn" class="botao">
+            Finalizar pedido
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+    <script src="js/script.js"></script>
+    <script src="js/dados.js"></script>
+  </body>
+</html>

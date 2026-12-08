@@ -1,0 +1,181 @@
+/* ============================== VARIÁVEIS DO CARDÁPIO E RESERVAS ============================== */
+:root {
+  /* Cardápio */
+  --cardapio-card-fundo: #161616;
+  --cardapio-card-borda: #2a2a2a;
+  --cardapio-card-sombra: rgba(0, 0, 0, 0.65);
+  --cardapio-titulo-item: #ffffff;
+  --cardapio-descricao-item: #b3b3b3;
+  --cardapio-preco: #f3a833;
+  --cardapio-btn-fundo: #f3a833;
+  --cardapio-btn-hover: #d93829;
+  --cardapio-bebida-fundo: #0a0a0a;
+  --cor-titulo-sub-titulo: #ffffff;
+
+  /* Reservas */
+  --reservas-fundo: #0a0a0a;
+  --reservas-campo-borda: #2a2a2a;
+  --reservas-campo-foco: #f3a833;
+}
+/* ============================== SEÇÕES DO CARDÁPIO ============================== */
+.menu-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.titulo-secao {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  color: var(--cor-titulo-sub-titulo);
+  margin-bottom: 0.5rem;
+}
+
+.subtitulo-secao {
+  font-size: 1.1rem;
+  color: var(--cor-titulo-sub-titulo);
+  font-weight: 300;
+}
+
+.menu-swiper,
+.drinks-swiper {
+  padding-bottom: 2.75rem;
+}
+
+.menu-swiper .swiper-slide,
+.drinks-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.menu-item {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--cardapio-card-fundo);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px var(--cardapio-card-sombra);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  border: 1px solid var(--cardapio-card-borda);
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px var(--cardapio-card-sombra);
+}
+
+.menu-item-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.menu-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover .menu-item-image img {
+  transform: scale(1.05);
+}
+
+.menu-item-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.menu-item-title {
+  font-family: "Playfair Display", serif;
+  font-size: 1.3rem;
+  color: var(--cardapio-titulo-item);
+  margin-bottom: 0.5rem;
+}
+
+.menu-item-description {
+  font-size: 0.9rem;
+  color: var(--cardapio-descricao-item);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.menu-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.menu-item-price {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  color: var(--cardapio-preco);
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  background: var(--cardapio-btn-fundo);
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: var(--cardapio-btn-hover);
+  transform: scale(1.1);
+}
+
+.add-to-cart-btn img {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+}
+
+.drink-item {
+  background: var(--cardapio-bebida-fundo);
+}
+
+.view-full-menu {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* ============================== SEÇÃO DE RESERVAS ============================== */
+#reservations .container {
+  background: var(--reservas-fundo);
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.reservations-content {
+  width: 100%;
+  max-width: 37.5rem;
+  min-width: 0;
+  text-align: center;
+  height: auto;
+  box-sizing: border-box;
+}

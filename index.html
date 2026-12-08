@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO, Autor e Assuntos da Pizzaria -->
+    <title>Pizzaria Artesanal | Massas de Fermentação Natural e Delivery</title>
+    <meta name="author" content="Flavio Santana" />
+    <meta
+      name="description"
+      content="Pizzaria artesanal com massa de fermentação natural, ingredientes frescos e selecionados. Peça sabores tradicionais e especiais pelo cardápio online, retirada ou delivery."
+    />
+    <meta
+      name="keywords"
+      content="pizzaria artesanal, pizza fermentação natural, delivery de pizza, cardápio online de pizza, pizza tradicional, pizza especial, borda recheada, reserva de mesa, pedir pizza online"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#b22222" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon%20(1).ico" />
+    <link rel="apple-touch-icon" href="favicon/favicon.ico" />
+
+    <!-- Open Graph (Compartilhamento em redes sociais e WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Pizzaria Artesanal" />
+    <meta
+      property="og:title"
+      content="Pizzaria Artesanal | Massas de Fermentação Natural e Delivery"
+    />
+    <meta
+      property="og:description"
+      content="Pizzas preparadas na hora com massa leve, recheios generosos e pedido prático para salão, retirada ou delivery."
+    />
+
+    <meta property="og:url" content="https://SEU-PROJETO.vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://SEU-PROJETO.vercel.app/assets/img/og-image.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Pizzaria Artesanal | Massas de Fermentação Natural e Delivery"
+    />
+    <meta
+      name="twitter:description"
+      content="Pizzas tradicionais e especiais feitas na hora com massa leve e ingredientes selecionados."
+    />
+    <!-- TODO: ATUALIZAR APÓS O DEPLOY (descomente e coloque a mesma URL da imagem acima)
+    <meta name="twitter:image" content="https://SEU-PROJETO.vercel.app/assets/img/og-image.png" />
+    <meta name="twitter:image:alt" content="Pizzaria Artesanal - Cardápio Online e Delivery" />
+    -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+
+    <link rel="stylesheet" href="css/geral.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsivo.css" />
+    <link rel="stylesheet" href="css/pagina-2.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container">
+        <nav id="barra-navegacao">
+          <div id="logo-navegacao">
+            <img
+              src="assets/img/icones/logo-pizza-redimensionada.webp"
+              alt="logo-pizza"
+              class="logo"
+            />
+            <span>Pizzaria Artesanal</span>
+          </div>
+          <ul id="lista-navegacao">
+            <li class="item-navegacao ativo">
+              <a href="#inicio">Home</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#food-menu">Menu</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#drinks-menu">Bebidas</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#reservations">Reservas</a>
+            </li>
+          </ul>
+
+          <div class="navegacao" aria-label="Navegação principal">
+            <button
+              id="cart-btn"
+              class="box-carrinho"
+              type="button"
+              aria-label="Abrir carrinho"
+            >
+              <span class="carrinho-compras">
+                <img
+                  src="assets/img/icones/carrinho-de-compras.png"
+                  alt="Carrinho de compras"
+                  class="carrinho-image"
+                />
+              </span>
+              <span id="quantidade-Carrinho" class="quantidade-Carrinho"
+                >0</span
+              >
+            </button>
+          </div>
+
+          <button id="botao-mobile">
+            <img
+              src="assets/img/icones/fechado.svg"
+              class="icone-menu"
+              alt="Menu"
+            />
+          </button>
+        </nav>
+        <div id="menu-mobile">
+          <ul id="lista-navegacao-mobile">
+            <li class="item-navegacao">
+              <a href="#inicio">Home</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#food-menu">Menu</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#drinks-menu">Bebidas</a>
+            </li>
+            <li class="item-navegacao">
+              <a href="#reservations">Reserve</a>
+            </li>
+          </ul>
+          <a href="#reservations" class="botao-padrao"> Reserve uma Mesa </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- HERO SECTION -->
+      <section id="inicio">
+        <div class="container">
+          <div class="hero-content">
+            <span class="horario" id="date-span"
+              >Funcionamos de terça a domingo, das 18h às 23h.</span
+            >
+            <h1 class="hero-title">Pizzaria Artesanal</h1>
+
+            <p class="hero-tagline">
+              Tradição, massa leve e sabor em cada fatia.
+            </p>
+            <p class="hero-description">
+              Sabores tradicionais e especiais preparados com massa artesanal,
+              molho da casa e ingredientes selecionados. Uma experiência
+              completa para aproveitar no salão ou pedir no delivery.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#food-menu" class="botao-padrao primary-btn">
+                Ver Menu
+              </a>
+              <a href="#reservations" class="botao-padrao secondary-btn">
+                Reserve uma Mesa
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOD -->
+      <section id="food-menu">
+        <div class="container">
+          <div class="menu-header">
+            <h2 class="titulo-secao">Nosso Cardápio</h2>
+            <p class="subtitulo-secao">
+              Descubra nossas obras-primas culinárias
+            </p>
+          </div>
+          <!-- card 1 -->
+          <div class="menu-swiper swiper">
+            <div class="swiper-wrapper">
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/marguerita.webp"
+                    alt="Grilled Ribeye Steak"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">01-Margherita</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate pelati artesanal, mussarela de búfala,
+                    manjericão fresco, azeite extravirgem e parmesão ralado.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 48,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="01-Margherita"
+                      data-price="48.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 2 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/calabresa.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">02-Calabresa</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate artesanal, mussarela especial, calabresa
+                    suína curada, cebola fatiada, orégano selecionado e azeite
+                    extravirgem.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 46,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="02-Calabresa"
+                      data-price="46.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 3 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/portuguesa.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">03-Portuguesa</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate artesanal, mussarela especial, presunto,
+                    ovos cozidos, cebola, ervilha, azeitonas e orégano.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 52,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="03-Portuguesa"
+                      data-price="52.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 4 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/4queijos.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">04-Quatro Queijos</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate, mussarela, provolone, gorgonzola e
+                    requeijão cremoso finalizado com parmesão gratinado.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 54,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="04-Quatro Queijos"
+                      data-price="54.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 5 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/catupiry.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">05-Frango com Catupiry</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate, mussarela, peito de frango desfiado
+                    temperado na casa e cobertura generosa de Catupiry original.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 52,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="05-Frango com Catupiry"
+                      data-price="52.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 6 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/peperoni.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">06-Pepperoni</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate artesanal, dupla camada de mussarela e
+                    fatias crocantes de pepperoni levemente picante.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 55,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="06-Pepperoni"
+                      data-price="55.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 7 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/napolitana.webp"
+                    alt="Truffle Mushroom Pasta"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">07-Napolitana</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate, mussarela, rodelas de tomate fresco, alho
+                    dourado laminado, parmesão alado e orégano.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 47,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="07-Napolitana"
+                      data-price="47.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 8 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/musarela.webp"
+                    alt="Salmon Teriyaki"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">08-Muçarela</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate artesanal, camada generosa de mussarela
+                    selecionada, rodelas de tomate e orégano fresco.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 44,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="08-Muçarela"
+                      data-price="44.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 9 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img src="assets/img/food/bacon.webp" alt="Caesar Salad" />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">09-Bacon com Milho</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate, mussarela, cubos de bacon defumado
+                    crocante, milho verde selecionado e orégano.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 50,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="09-Bacon com Milho"
+                      data-price="50.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 10 -->
+              <div class="menu-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/food/toscana.webp"
+                    alt="Chocolate Lava Cake"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">10-Toscana</h3>
+                  <p class="menu-item-description">
+                    Molho de tomate artesanal, mussarela especial, linguiça
+                    toscana artesanal, cebola roxa, orégano e azeite
+                    extravirgem.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 49,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="10-Toscana"
+                      data-price="49.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEBIDAS -->
+      <section id="drinks-menu">
+        <div class="container">
+          <div class="menu-header">
+            <h2 class="titulo-secao">Nosso Menu de Bebidas</h2>
+            <p class="subtitulo-secao">
+              Refresque seu paladar com nossas bebidas
+            </p>
+          </div>
+          <!-- card 1 -->
+          <div class="drinks-swiper swiper">
+            <div class="swiper-wrapper">
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img src="assets/img/bebidas/coca-2l.webp" alt="coca-coca" />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">01-Coca-Cola 2L</h3>
+                  <p class="menu-item-description">
+                    Refrigerante tradicional gelado, ideal para compartilhar com
+                    toda a família.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 15,90</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="01-Coca-Cola 2L"
+                      data-price="15.90"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 2 -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/coca-zero.webp"
+                    alt="White Wine"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">02-Coca-Cola Zero 2L</h3>
+                  <p class="menu-item-description">
+                    O sabor original da Coca-Cola sem açúcar, servido bem
+                    gelado.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 15,90</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="02-Coca-Cola Zero 2L"
+                      data-price="15.90"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 3 -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/Guaraná-Antarctica-ClipSnap-comprimida.webp"
+                    alt="Classic Mojito"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">03-Guaraná Antarctica 2L</h3>
+                  <p class="menu-item-description">
+                    Refrigerante original brasileiro de guaraná, refrescante e
+                    bem gelado.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 14,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="03-Guaraná Antarctica 2L"
+                      data-price="14.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 4  -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/coca-cola-lataClipScomprimida.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">04-Coca-Cola Lata 350ml</h3>
+                  <p class="menu-item-description">
+                    Refrigerante individual gelado, perfeito para acompanhar sua
+                    pizza.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 7,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="04-Coca-Cola Lata 350ml"
+                      data-price="07.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 5  -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/guarana-lata.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">
+                    05-Guaraná Antarctica Lata 350ml
+                  </h3>
+                  <p class="menu-item-description">
+                    Lata individual bem gelada, leve e refrescante.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 6,50</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="05-Guaraná Antarctica Lata 350ml"
+                      data-price="06.50"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 6  -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/fanta-lata.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">06-Fanta Laranja Lata 350ml</h3>
+                  <p class="menu-item-description">
+                    Refrigerante sabor laranja bem gelado em embalagem
+                    individual
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 6,50</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="06-Fanta Laranja Lata 350ml"
+                      data-price="06.50"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 7  -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/suco-laranja.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">
+                    07-Suco Natural de Laranja 500ml
+                  </h3>
+                  <p class="menu-item-description">
+                    Suco feito na hora com laranjas frescas selecionadas, sem
+                    conservantes.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 12,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="07-Suco Natural de Laranja 500ml"
+                      data-price="12.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 8  -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/suco-uva.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">08-Suco de Uva Integral 300ml</h3>
+                  <p class="menu-item-description">
+                    Suco 100% integral, encorpado e sem adição de açúcar,
+                    servido gelado.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 11,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="08-Suco de Uva Integral 300ml"
+                      data-price="11.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 9 -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/AQUA-sem gasc.webp"
+                    alt="Iced Latte"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">09-Água Mineral sem Gás 500ml</h3>
+                  <p class="menu-item-description">
+                    Água mineral natural pura e refrescante, servida gelada.
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 5,00</span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="09-Água Mineral sem Gás 500ml"
+                      data-price="5.00"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- card 10 -->
+              <div class="menu-item drink-item swiper-slide">
+                <div class="menu-item-image">
+                  <img
+                    src="assets/img/bebidas/agua-coco.webp"
+                    alt="Fresh Lemonade"
+                  />
+                </div>
+                <div class="menu-item-content">
+                  <h3 class="menu-item-title">10-Água de Coco</h3>
+                  <p class="menu-item-description">
+                    Água de coco gelada e refrescante, caixinha 200ml ou 330ml
+                  </p>
+                  <div class="menu-item-footer">
+                    <span class="menu-item-price">R$ 6,50 </span>
+                    <button
+                      type="button"
+                      class="add-to-cart-btn"
+                      data-name="10-Água de Coco"
+                      data-price="6.50"
+                    >
+                      <img
+                        src="assets/img/icones/shopping-cart.svg"
+                        alt="Adicionar ao carrinho"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVATIONS SECTION -->
+      <section id="reservations">
+        <div class="container">
+          <div class="reservations-content">
+            <h2 class="titulo-secao">Fazer uma Reserva</h2>
+            <p class="subtitulo-secao">
+              Reserve sua mesa para uma experiência gastronômica inesquecível
+            </p>
+
+            <div class="resos-widget-wrapper">
+              <iframe
+                src="https://restaurant-1796216138.resos.com/booking"
+                title="Fazer uma Reserva"
+                width="100%"
+                height="650"
+                frameborder="0"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Botão de exemplo para abrir o modal (pode passar o nome e preço do item) -->
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Horário de Funcionamento</h3>
+            <p>Terça a Domingo: 18h às 23h</p>
+            <p>Delivery e Salão: todos os dias de atendimento</p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Localização</h3>
+            <p>Rua das Flores, 123</p>
+            <p>Centro — Cidade Exemplo, SP</p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Reservas</h3>
+            <p>Telefone: (11) 99999-9999</p>
+            <p>E-mail: reservas@pizzariaartesanal.com.br</p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Contato por E-mail</h3>
+            <p>contato@pizzariaartesanal.com.br</p>
+            <p>atendimento@pizzariaartesanal.com.br</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-links">
+            <a href="#">Sobre Nós</a>
+            <a href="#">Nosso Cardápio</a>
+            <a href="#">Reservas</a>
+            <a href="#">Contato</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#">
+              <img
+                src="assets/img/icon/facebook-icon-free-png.webp"
+                alt="Facebook"
+              />
+            </a>
+            <a href="#">
+              <img src="assets/img/icon/instagram.png" alt="Instagram" />
+            </a>
+            <a
+              href="https://wa.me/5517999999999"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp"
+            >
+              <img src="assets/img/icon/whatsapp.png" alt="WhatsApp" />
+            </a>
+          </div>
+
+          <div class="footer-newsletter">
+            <p>Assine nossa newsletter</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button class="newsletter-btn">inscrever-se</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-copyright">
+          <p>&copy; 2026 Pizzaria Artesanal. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =============================================
+     MODAL DO CARRINHO
+     ============================================= -->
+    <div class="container-modal">
+      <div class="modal-caixa-menor" id="cart-modal">
+        <h2 class="meu-carinho">Meu carrinho</h2>
+
+        <div id="cart-itens" class="card-item"></div>
+        <p class="preco-total">Total: <span id="cart-total">0.00</span></p>
+
+        <p class="endereco-entrega">ENDEREÇO DE ENTREGA</p>
+
+        <!-- 1. Campo de CEP -->
+        <input
+          type="text"
+          placeholder="Digite seu CEP (ex: 01001000)"
+          id="cep-input"
+          class="input-type"
+        />
+
+        <!-- 2. Campo da Rua (preenchido pela API) -->
+        <input
+          type="text"
+          placeholder="Rua, Bairro, Cidade"
+          id="address"
+          class="input-type"
+        />
+
+        <!-- 3. Campo de Número / Complemento -->
+        <input
+          type="text"
+          placeholder="Número da casa / Apto / Bloco"
+          id="address-number"
+          class="input-type"
+        />
+
+        <p class="digite-erro hidden" id="address-warn">
+          Digite seu endereco completo
+        </p>
+
+        <div class="botoes-modal">
+          <button type="button" id="close-modal-btn" class="botao">
+            Fechar
+          </button>
+          <button type="button" id="checkout-btn" class="botao">
+            Finalizar pedido
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script defer src="js/dados.js"></script>
+  </body>
+</html>
