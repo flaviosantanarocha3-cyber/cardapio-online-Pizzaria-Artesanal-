@@ -44,11 +44,11 @@ $(document).ready(function () {
         spaceBetween: 16,
       },
       768: {
-        slidesPerView: 2.1,
+        slidesPerView: 2,
         spaceBetween: 24,
       },
-      992: {
-        slidesPerView: 2.5,
+      991: {
+        slidesPerView: 2,
         spaceBetween: 24,
       },
       1200: {
