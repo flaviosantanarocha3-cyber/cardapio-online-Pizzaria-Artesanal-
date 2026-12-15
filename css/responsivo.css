@@ -299,7 +299,7 @@
     max-width: 34ch; /* Controla o tamanho da linha (cerca de 34 caracteres) */
     margin: 0 auto 1.5rem auto; /* Centraliza o bloco de texto */
     padding: 0 1rem; /* Garante respiro nas laterais */
-    text-align: justify;
+    text-align: center;
     font-size: 0.95rem;
     line-height: 1.6; /* Dá respiro entre as linhas */
     text-wrap: pretty; /* Evita palavras sozinhas na última linha */
